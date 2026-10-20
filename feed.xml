@@ -83,7 +83,7 @@
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
       <description>This editorial examines how legalization policies have evolved across the United States and the unintended consequences that followed. It discusses rising use, health effects, and the need for policymakers to adjust regulatory frameworks to balance personal freedom with public health protections.</description>
     </item>
-    <lastBuildDate>Tue, 08 Sep 2026 13:28:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 20 Oct 2026 02:36:46 GMT</lastBuildDate>
   <item>
     <title>Audio Pending</title>
     <guid isPermaLink="false">reads-to-podcast:f2ba2d5c-000c-4dd7-84c2-a3f1d8c1deae</guid>
@@ -173,6 +173,44 @@
     <guid isPermaLink="false">reads-to-podcast:0c927999-7118-4737-8417-2370fae6596c</guid>
     <pubDate>Tue, 08 Sep 2026 13:28:31 GMT</pubDate>
     <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/why-coaching-systems-beat-raw-stats-0c927999-7118-4737-8417-2370fae6596c.mp3" length="5642020" type="audio/mpeg" />
+  </item>
+  <item>
+    <title>The Biggest Launch Since ChatGPT (Muse)</title>
+    <guid isPermaLink="false">reads-to-podcast:4ed99f13-f915-4bd2-9cb4-15479e19d598</guid>
+    <pubDate>Tue, 20 Oct 2026 02:36:46 GMT</pubDate>
+    <author>Cleo Abram</author>
+    <link>https://www.youtube.com/watch?v=1LRvMRC_pfY</link>
+    <description>Cleo Abram interviews Meta AI Chief Alexandr Wang on HUGE* Conversations about Muse, AI agents, trust, personal data, discretion, oversight, and AI regulation. The conversation explores what AI assistants can do and the questions raised by increasingly capable systems.
+
+Host: Cleo Abram
+Guest: Alexandr Wang
+Original YouTube release: October 7, 2026
+Duration: 1:08:21
+Source: https://www.youtube.com/watch?v=1LRvMRC_pfY
+
+Chapters (from the original video):
+0:00 What is Muse?
+1:30 Who is Alexandr Wang? 
+3:04 Why is Muse exploding?
+6:45 Why do I need an AI assistant?
+10:24 What does an AI agent sound like on the phone?
+13:03 Why is Muse a cute little guy?
+17:38 What does Meta do with my information?
+18:54 Where does my information actually live? 
+24:18 How do you teach an AI discretion?
+29:16 Can AI police other AI?
+34:43 What happened in the OpenAI hack?
+40:50 How do we regulate AI?
+44:29 How fast has AI actually moved? 
+55:26 Why build an AI agent?
+1:00:47 What is personal superintelligence?
+1:03:09 What does Alexandr Wang believe about people?
+1:06:46 How does Alexandr Wang want to be remembered?
+1:08:03 :)
+
+HUGE* Conversations is an independent journalistic interview show.
+Creator: https://www.youtube.com/cleoabram</description>
+    <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/the-biggest-launch-since-chatgpt-muse-4ed99f13-f915-4bd2-9cb4-15479e19d598.mp3" length="98425273" type="audio/mpeg" />
   </item>
 </channel>
 </rss>
