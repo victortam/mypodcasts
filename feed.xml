@@ -83,7 +83,7 @@
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
       <description>This editorial examines how legalization policies have evolved across the United States and the unintended consequences that followed. It discusses rising use, health effects, and the need for policymakers to adjust regulatory frameworks to balance personal freedom with public health protections.</description>
     </item>
-    <lastBuildDate>Tue, 20 Oct 2026 02:36:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 16:47:08 GMT</lastBuildDate>
   <item>
     <title>Audio Pending</title>
     <guid isPermaLink="false">reads-to-podcast:f2ba2d5c-000c-4dd7-84c2-a3f1d8c1deae</guid>
@@ -211,6 +211,37 @@ Chapters (from the original video):
 HUGE* Conversations is an independent journalistic interview show.
 Creator: https://www.youtube.com/cleoabram</description>
     <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/the-biggest-launch-since-chatgpt-muse-4ed99f13-f915-4bd2-9cb4-15479e19d598.mp3" length="98425273" type="audio/mpeg" />
+  </item>
+  <item>
+    <title>Stan Druckenmiller: Why He&apos;s &quot;Not Playing&quot; Right Now | TomorrowX Summit</title>
+    <guid isPermaLink="false">reads-to-podcast:b2005d45-c4d3-4eef-89a0-b784af083e64</guid>
+    <pubDate>Sun, 22 Nov 2026 16:47:08 GMT</pubDate>
+    <author>iConnections</author>
+    <link>https://www.youtube.com/watch?v=6r3D-CMJkuI</link>
+    <description>Stan Druckenmiller, CEO of Duquesne Family Office, speaks with Iliana Bouzali of Morgan Stanley at TomorrowX Summit in Austin. He discusses capital preservation amid uncertainty, risk management, AI applications and agents, and the habits that distinguish great investors. He also shares his predictions for the next decade, including fusion, space-based data centers, and cancer treatment.
+
+Creator: iConnections
+Guest: Stan Druckenmiller
+Interviewer: Iliana Bouzali (Morgan Stanley)
+Event: TomorrowX Summit, Austin
+Original YouTube release: November 18, 2026
+Duration: 23:37
+Source: https://www.youtube.com/watch?v=6r3D-CMJkuI
+
+Chapters (from the original video):
+0:00 How Gavin Baker called the AI boom
+1:15 Looking back at January&apos;s portfolio
+4:11 Why everything has flipped
+5:34 I&apos;m not playing
+9:09 Hot streaks, cold streaks and risk management
+10:55 What he&apos;s watching: AI use cases
+13:11 What&apos;s happening quietly
+16:21 How smart people get in their own way
+18:04 What separates great investors
+19:16 How Stan makes decisions
+20:24 Predictions for the next ten years
+21:41 Fill in the blanks</description>
+    <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/stan-druckenmiller-why-he-s-not-playing-right-now-tomorrowx--b2005d45-c4d3-4eef-89a0-b784af083e64.mp3" length="34015490" type="audio/mpeg" />
   </item>
 </channel>
 </rss>
