@@ -83,7 +83,7 @@
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
       <description>This editorial examines how legalization policies have evolved across the United States and the unintended consequences that followed. It discusses rising use, health effects, and the need for policymakers to adjust regulatory frameworks to balance personal freedom with public health protections.</description>
     </item>
-    <lastBuildDate>Sun, 22 Nov 2026 16:47:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:48:21 GMT</lastBuildDate>
   <item>
     <title>Audio Pending</title>
     <guid isPermaLink="false">reads-to-podcast:f2ba2d5c-000c-4dd7-84c2-a3f1d8c1deae</guid>
@@ -242,6 +242,18 @@ Chapters (from the original video):
 20:24 Predictions for the next ten years
 21:41 Fill in the blanks</description>
     <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/stan-druckenmiller-why-he-s-not-playing-right-now-tomorrowx--b2005d45-c4d3-4eef-89a0-b784af083e64.mp3" length="34015490" type="audio/mpeg" />
+  </item>
+  <item>
+    <title>Tinker Taylor Founder Guy</title>
+    <guid isPermaLink="false">reads-to-podcast:c33c13c0-f2ef-448d-ba9e-9d7d8ae2a697</guid>
+    <pubDate>Sun, 29 Nov 2026 15:48:21 GMT</pubDate>
+    <author>Dom Cooke / Colossus</author>
+    <link>https://colossus.com/article/bret-taylor-founder-guy/</link>
+    <description>Dom Cooke talks with Bret Taylor about his path through Google Maps, Facebook, Salesforce, and OpenAI, and his ambition to build a company that outlasts him. Their conversation explores Sierra, the AI company he co-founded with Clay Bavor, and how AI agents could reshape the relationship between businesses and their customers.
+
+By Dom Cooke, Colossus, November 2026.
+Original article: https://colossus.com/article/bret-taylor-founder-guy/</description>
+    <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/tinker-taylor-founder-guy-c33c13c0-f2ef-448d-ba9e-9d7d8ae2a697.mp3" length="77210434" type="audio/mpeg" />
   </item>
 </channel>
 </rss>
