@@ -83,7 +83,7 @@
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
       <description>This editorial examines how legalization policies have evolved across the United States and the unintended consequences that followed. It discusses rising use, health effects, and the need for policymakers to adjust regulatory frameworks to balance personal freedom with public health protections.</description>
     </item>
-    <lastBuildDate>Sat, 26 Dec 2026 14:59:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:59:57 GMT</lastBuildDate>
   <item>
     <title>Audio Pending</title>
     <guid isPermaLink="false">reads-to-podcast:f2ba2d5c-000c-4dd7-84c2-a3f1d8c1deae</guid>
@@ -336,6 +336,15 @@ Original release date: 20261120
 
 33:05 Signing an original copy of The 4-Hour Workweek</description>
     <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/timeless-principles-for-fast-changing-times-asymmetric-bets--d7dcda30-e881-4485-91aa-29cabf1c62fb.m4a" length="33169484" type="audio/mp4" />
+  </item>
+  <item>
+    <title>How to Think Like a Pro Investor — Interview with Michael Mauboussin</title>
+    <guid isPermaLink="false">reads-to-podcast:069d1161-f438-4242-aff2-d21e321af4a9</guid>
+    <pubDate>Sat, 26 Dec 2026 14:59:57 GMT</pubDate>
+    <author>Peter Coy</author>
+    <link>https://petercoy.substack.com/p/how-to-think-like-a-pro-investor</link>
+    <description>Peter Coy talks with Michael Mauboussin about The Investing Mind. Audio from the full video conversation. https://petercoy.substack.com/p/how-to-think-like-a-pro-investor</description>
+    <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/how-to-think-like-a-pro-investor-interview-with-michael-maub-069d1161-f438-4242-aff2-d21e321af4a9.mp3" length="23773824" type="audio/mpeg" />
   </item>
 </channel>
 </rss>
