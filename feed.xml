@@ -83,7 +83,7 @@
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
       <description>This editorial examines how legalization policies have evolved across the United States and the unintended consequences that followed. It discusses rising use, health effects, and the need for policymakers to adjust regulatory frameworks to balance personal freedom with public health protections.</description>
     </item>
-    <lastBuildDate>Sat, 26 Dec 2026 14:59:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:16:03 GMT</lastBuildDate>
   <item>
     <title>Audio Pending</title>
     <guid isPermaLink="false">reads-to-podcast:f2ba2d5c-000c-4dd7-84c2-a3f1d8c1deae</guid>
@@ -345,6 +345,15 @@ Original release date: 20261120
     <link>https://petercoy.substack.com/p/how-to-think-like-a-pro-investor</link>
     <description>Peter Coy talks with Michael Mauboussin about The Investing Mind. Audio from the full video conversation. https://petercoy.substack.com/p/how-to-think-like-a-pro-investor</description>
     <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/how-to-think-like-a-pro-investor-interview-with-michael-maub-069d1161-f438-4242-aff2-d21e321af4a9.mp3" length="23773824" type="audio/mpeg" />
+  </item>
+  <item>
+    <title>Sharp Text Voice Test B — Amazon Polly</title>
+    <guid isPermaLink="false">reads-to-podcast:3d89858d-4ca8-4771-929c-6ea084d3f828</guid>
+    <pubDate>Sun, 27 Dec 2026 04:16:03 GMT</pubDate>
+    <author>Andrew Sharp</author>
+    <link>https://sharptext.net/2026/the-2026-year-in-review/</link>
+    <description>AI-generated narration of the opening of The 2026 Year in Review by Andrew Sharp. Amazon Polly Neural, with Joanna reading the article and Matthew reading the quotations.</description>
+    <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/sharp-text-voice-test-b-amazon-polly-3d89858d-4ca8-4771-929c-6ea084d3f828.mp3" length="576812" type="audio/mpeg" />
   </item>
 </channel>
 </rss>
