@@ -83,7 +83,7 @@
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
       <description>This editorial examines how legalization policies have evolved across the United States and the unintended consequences that followed. It discusses rising use, health effects, and the need for policymakers to adjust regulatory frameworks to balance personal freedom with public health protections.</description>
     </item>
-    <lastBuildDate>Sun, 27 Dec 2026 04:16:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:08:55 GMT</lastBuildDate>
   <item>
     <title>Audio Pending</title>
     <guid isPermaLink="false">reads-to-podcast:f2ba2d5c-000c-4dd7-84c2-a3f1d8c1deae</guid>
@@ -354,6 +354,15 @@ Original release date: 20261120
     <link>https://sharptext.net/2026/the-2026-year-in-review/</link>
     <description>AI-generated narration of the opening of The 2026 Year in Review by Andrew Sharp. Amazon Polly Neural, with Joanna reading the article and Matthew reading the quotations.</description>
     <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/sharp-text-voice-test-b-amazon-polly-3d89858d-4ca8-4771-929c-6ea084d3f828.mp3" length="576812" type="audio/mpeg" />
+  </item>
+  <item>
+    <title>The 2026 Year in Review</title>
+    <guid isPermaLink="false">reads-to-podcast:1f946760-061a-442d-a69e-e863ab8dbf8e</guid>
+    <pubDate>Sun, 27 Dec 2026 15:08:55 GMT</pubDate>
+    <author>Andrew Sharp</author>
+    <link>https://sharptext.net/2026/the-2026-year-in-review/</link>
+    <description>Synthetic narration of the Sharp Text article using Amazon Polly.</description>
+    <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/the-2026-year-in-review-1f946760-061a-442d-a69e-e863ab8dbf8e.mp3" length="3286748" type="audio/mpeg" />
   </item>
 </channel>
 </rss>
