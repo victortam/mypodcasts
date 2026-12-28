@@ -83,7 +83,7 @@
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
       <description>This editorial examines how legalization policies have evolved across the United States and the unintended consequences that followed. It discusses rising use, health effects, and the need for policymakers to adjust regulatory frameworks to balance personal freedom with public health protections.</description>
     </item>
-    <lastBuildDate>Mon, 28 Dec 2026 13:25:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:34:51 GMT</lastBuildDate>
   <item>
     <title>Audio Pending</title>
     <guid isPermaLink="false">reads-to-podcast:f2ba2d5c-000c-4dd7-84c2-a3f1d8c1deae</guid>
@@ -371,6 +371,15 @@ Original release date: 20261120
     <author>David Oks</author>
     <link>https://davidoks.blog/p/why-the-atm-didnt-kill-bank-teller</link>
     <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/why-atms-didn-t-kill-bank-teller-jobs-but-the-iphone-did-80379a24-6d02-42f9-abc6-ef3bfab639f2.mp3" length="8892288" type="audio/mpeg" />
+  </item>
+  <item>
+    <title>Why China got rich and India didn&apos;t</title>
+    <guid isPermaLink="false">reads-to-podcast:01155bd0-f5c6-4c6d-abc4-ab95dd1943f7</guid>
+    <pubDate>Mon, 28 Dec 2026 15:34:51 GMT</pubDate>
+    <author>David Oks</author>
+    <link>https://davidoks.blog/p/why-china-got-rich-and-india-didnt</link>
+    <description>Source: &lt;a href=&quot;https://davidoks.blog/p/why-china-got-rich-and-india-didnt&quot;&gt;https://davidoks.blog/p/why-china-got-rich-and-india-didnt&lt;/a&gt;</description>
+    <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/why-china-got-rich-and-india-didn-t-01155bd0-f5c6-4c6d-abc4-ab95dd1943f7.mp3" length="10770624" type="audio/mpeg" />
   </item>
 </channel>
 </rss>
