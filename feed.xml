@@ -83,7 +83,7 @@
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
       <description>This editorial examines how legalization policies have evolved across the United States and the unintended consequences that followed. It discusses rising use, health effects, and the need for policymakers to adjust regulatory frameworks to balance personal freedom with public health protections.</description>
     </item>
-    <lastBuildDate>Sun, 27 Dec 2026 15:08:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:25:32 GMT</lastBuildDate>
   <item>
     <title>Audio Pending</title>
     <guid isPermaLink="false">reads-to-podcast:f2ba2d5c-000c-4dd7-84c2-a3f1d8c1deae</guid>
@@ -363,6 +363,14 @@ Original release date: 20261120
     <link>https://sharptext.net/2026/the-2026-year-in-review/</link>
     <description>Synthetic narration of the Sharp Text article using Amazon Polly.</description>
     <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/the-2026-year-in-review-1f946760-061a-442d-a69e-e863ab8dbf8e.mp3" length="3286748" type="audio/mpeg" />
+  </item>
+  <item>
+    <title>Why ATMs didn’t kill bank teller jobs, but the iPhone did</title>
+    <guid isPermaLink="false">reads-to-podcast:80379a24-6d02-42f9-abc6-ef3bfab639f2</guid>
+    <pubDate>Mon, 28 Dec 2026 13:25:32 GMT</pubDate>
+    <author>David Oks</author>
+    <link>https://davidoks.blog/p/why-the-atm-didnt-kill-bank-teller</link>
+    <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/why-atms-didn-t-kill-bank-teller-jobs-but-the-iphone-did-80379a24-6d02-42f9-abc6-ef3bfab639f2.mp3" length="8892288" type="audio/mpeg" />
   </item>
 </channel>
 </rss>
