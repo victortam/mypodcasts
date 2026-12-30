@@ -83,7 +83,7 @@
       <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
       <description>This editorial examines how legalization policies have evolved across the United States and the unintended consequences that followed. It discusses rising use, health effects, and the need for policymakers to adjust regulatory frameworks to balance personal freedom with public health protections.</description>
     </item>
-    <lastBuildDate>Wed, 30 Dec 2026 03:26:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:37:56 GMT</lastBuildDate>
   <item>
     <title>Audio Pending</title>
     <guid isPermaLink="false">reads-to-podcast:f2ba2d5c-000c-4dd7-84c2-a3f1d8c1deae</guid>
@@ -389,6 +389,15 @@ Original release date: 20261120
     <link>https://aletteraday.substack.com/p/the-teacher-warren-buffett</link>
     <description>Free excerpt only. The rest of this article is behind a paywall.&lt;br&gt;&lt;br&gt;Source: &lt;a href=&quot;https://aletteraday.substack.com/p/the-teacher-warren-buffett&quot;&gt;https://aletteraday.substack.com/p/the-teacher-warren-buffett&lt;/a&gt;</description>
     <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/excerpt-the-teacher-warren-buffett-3bf6b6e4-44af-4448-8845-49bd640e444a.mp3" length="6776588" type="audio/mpeg" />
+  </item>
+  <item>
+    <title>The Most Enlightening Words Possible</title>
+    <guid isPermaLink="false">reads-to-podcast:25956217-c4f5-46c8-b07c-72649b166fc5</guid>
+    <pubDate>Wed, 30 Dec 2026 21:37:56 GMT</pubDate>
+    <author>Gurwinder</author>
+    <link>https://www.gurwinder.blog/p/the-most-enlightening-words-youll</link>
+    <description>Source: &lt;a href=&quot;https://www.gurwinder.blog/p/the-most-enlightening-words-youll&quot;&gt;https://www.gurwinder.blog/p/the-most-enlightening-words-youll&lt;/a&gt;</description>
+    <enclosure url="https://my-podcast-audio.s3.us-east-2.amazonaws.com/episodes/the-most-enlightening-words-possible-25956217-c4f5-46c8-b07c-72649b166fc5.mp3" length="19979856" type="audio/mpeg" />
   </item>
 </channel>
 </rss>
